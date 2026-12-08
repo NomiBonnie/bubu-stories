@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-08T18:15:26+08:00",
- "remaining": 64,
- "used": 36,
+ "updated": "2026-12-08T21:15:45+08:00",
+ "remaining": 63,
+ "used": 37,
  "resetText": "4天后 07:19",
  "lines": [
   {
-   "icon": "🏦",
-   "text": "Zora 支票 HK$200,000 待清算",
-   "sub": "今日16:00前可用"
+   "icon": "🌧️",
+   "text": "深圳连雨降温至18°",
+   "sub": "明夜16° 周五18°"
   },
   {
-   "icon": "🌧️",
-   "text": "深圳周四暴雨18°",
-   "sub": "明后天大雨降温"
+   "icon": "💡",
+   "text": "同模型不同harness，成败看harness",
+   "sub": "Nadella今日原话"
   },
   {
    "icon": "💳",
