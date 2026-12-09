@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T09:15:26+08:00",
- "remaining": 62,
- "used": 38,
+ "updated": "2026-12-09T12:15:22+08:00",
+ "remaining": 60,
+ "used": 40,
  "resetText": "3天后 07:19",
  "lines": [
   {
@@ -10,9 +10,9 @@
    "sub": "周五小雨19°"
   },
   {
-   "icon": "💰",
-   "text": "E*TRADE DRIP已取消登记",
-   "sub": "分红改现金发放"
+   "icon": "💡",
+   "text": "AI的主要用户不再是人",
+   "sub": "agent token已是人类10倍"
   },
   {
    "icon": "🎂",
