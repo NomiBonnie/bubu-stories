@@ -1,23 +1,13 @@
 {
- "updated": "2026-12-08T21:15:45+08:00",
- "remaining": 63,
- "used": 37,
- "resetText": "4天后 07:19",
+ "updated": "2026-12-09T08:20:59+08:00",
+ "remaining": 62,
+ "used": 38,
+ "resetText": "3天后 07:19",
  "lines": [
   {
-   "icon": "🌧️",
-   "text": "深圳连雨降温至18°",
-   "sub": "明夜16° 周五18°"
-  },
-  {
-   "icon": "💡",
-   "text": "同模型不同harness，成败看harness",
-   "sub": "Nadella今日原话"
-  },
-  {
-   "icon": "💳",
-   "text": "招行商务卡账单 ¥1,832.20",
-   "sub": "今天"
+   "icon": "🎂",
+   "text": "12/12 Don 生日",
+   "sub": "还有3天"
   }
  ]
 }
