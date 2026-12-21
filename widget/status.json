@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T21:15:58+08:00",
- "remaining": 92,
- "used": 8,
- "resetText": "6天后 07:20",
+ "updated": "2026-12-21T08:21:07+08:00",
+ "remaining": 91,
+ "used": 9,
+ "resetText": "5天后 07:20",
  "lines": [
   {
    "icon": "🧳",
@@ -16,8 +16,8 @@
   },
   {
    "icon": "📧",
-   "text": "Outlook邮箱需重新登录",
-   "sub": "Hotmail今日未查到，重连后恢复早报"
+   "text": "Todoist账号1/4前登录保留",
+   "sub": "不登录将删除，2019前历史1/31失效"
   }
  ]
 }
