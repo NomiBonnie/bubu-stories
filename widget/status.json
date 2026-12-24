@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-24T08:22:59+08:00",
- "remaining": 55,
- "used": 45,
+ "updated": "2026-12-24T09:15:57+08:00",
+ "remaining": 54,
+ "used": 46,
  "resetText": "2天后 07:20",
  "lines": [
+  {
+   "icon": "🎅",
+   "text": "今晚生成咘咘圣诞老人视频",
+   "sub": "额度约21:57释放·自动生成还是到时叫NOMI待定"
+  },
   {
    "icon": "🔐",
    "text": "多账号新设备登录待确认",
    "sub": "Apple/GitHub/Google/招行/E*TRADE，非本人需改密码"
-  },
-  {
-   "icon": "📧",
-   "text": "Outlook邮箱需重新登录",
-   "sub": "Hotmail仍未查到，重连后恢复早报"
   },
   {
    "icon": "🏦",
