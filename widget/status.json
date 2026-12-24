@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-23T21:15:31+08:00",
- "remaining": 60,
- "used": 40,
- "resetText": "3天后 07:20",
+ "updated": "2026-12-24T08:22:59+08:00",
+ "remaining": 55,
+ "used": 45,
+ "resetText": "2天后 07:20",
  "lines": [
-  {
-   "icon": "🎅",
-   "text": "今晚拍圣诞老人视频照片",
-   "sub": "约22:18提醒·窗户和放礼物的位置"
-  },
-  {
-   "icon": "🍽️",
-   "text": "今晚请Tracy吃饭·餐厅待定",
-   "sub": "去梧桐村接人→蛇口·Tina湖北至今日"
-  },
   {
    "icon": "🔐",
    "text": "多账号新设备登录待确认",
    "sub": "Apple/GitHub/Google/招行/E*TRADE，非本人需改密码"
+  },
+  {
+   "icon": "📧",
+   "text": "Outlook邮箱需重新登录",
+   "sub": "Hotmail仍未查到，重连后恢复早报"
+  },
+  {
+   "icon": "🏦",
+   "text": "微众行稳半年定开5M可赎回",
+   "sub": "12/28 15:00前在微众App操作"
   }
  ]
 }
