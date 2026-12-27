@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T18:15:28+08:00",
- "remaining": 96,
- "used": 4,
- "resetText": "7天后 07:20",
+ "updated": "2026-12-27T08:22:03+08:00",
+ "remaining": 93,
+ "used": 7,
+ "resetText": "6天后 07:20",
  "lines": [
   {
    "icon": "⛰️",
@@ -15,9 +15,9 @@
    "sub": "礼物待备，时间地点等通知"
   },
   {
-   "icon": "🔐",
-   "text": "多账号登录/注册待确认",
-   "sub": "招行·山姆·卡地亚，非本人需处理"
+   "icon": "▶️",
+   "text": "YouTube Premium家庭成员可能暂停",
+   "sub": "1/9前连共享家庭Wi-Fi看一次或联系YouTube"
   }
  ]
 }
