@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T20:59:41+08:00",
- "remaining": 72,
- "used": 28,
- "resetText": "4天后 07:20",
+ "updated": "2026-12-30T08:25:23+08:00",
+ "remaining": 71,
+ "used": 29,
+ "resetText": "3天后 07:20",
  "lines": [
   {
    "icon": "🎂",
@@ -17,7 +17,7 @@
   {
    "icon": "💻",
    "text": "XJ来家里设置GPT·时间待定",
-   "sub": "还有2天"
+   "sub": "明天"
   }
  ]
 }
